@@ -1,0 +1,11 @@
+可驗證的上下文壓縮技術棧 + Agent 生態 + WebGPU 混合渲染引擎
+Axima 是一個開源技術系列，核心是「可驗證的確定性上下文壓縮」——零模型、零成本、多輪不漂移
+並圍繞它建構了完整的 Agent 工具鏈與 3D 渲染引擎
+Axima-Flux 可驗證上下文壓縮引擎，確定性算法：評分競爭、雙通道、去重、撤銷檢測
+Axima-SPEC 跨語言規格書，純文檔零代碼，定義系列行為契約
+Axima-CJK CJK 分词与压缩优化：词典分词、字符 n-gram、词频、CJK 占比与切分
+Axima-CLI 统一命令行入口：命令注册表、分发、内置 help/list/version、可信目录插件发现
+Axima-RAG 零成本可验证检索：文档切块、BM25 词频检索、可解释贡献，无需 embedding
+Axima-BENCH 可重放軌跡評測，Token 與正確率基準，證明壓縮真的有效
+Axima-TRACE Agent 執行軌跡記錄：LLM 與工具調用、token、耗時、JSONL 導出
+Axima-PLAN 任務分解與規劃：DAG 步驟、拓撲排序、環檢測、失敗重試、JSON 持久化

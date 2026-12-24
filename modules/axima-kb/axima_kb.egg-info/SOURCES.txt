@@ -1,0 +1,8 @@
+LICENSE
+README.md
+pyproject.toml
+axima/kb.py
+axima_kb.egg-info/PKG-INFO
+axima_kb.egg-info/SOURCES.txt
+axima_kb.egg-info/dependency_links.txt
+axima_kb.egg-info/top_level.txt

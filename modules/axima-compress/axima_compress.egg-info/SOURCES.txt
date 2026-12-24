@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+setup.py
+axima/compress.py
+axima_compress.egg-info/PKG-INFO
+axima_compress.egg-info/SOURCES.txt
+axima_compress.egg-info/dependency_links.txt
+axima_compress.egg-info/top_level.txt

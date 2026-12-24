@@ -1,0 +1,78 @@
+{
+  "corpus": [
+    {
+      "role": "user",
+      "content": "我们决定采用 Rust 核心实现，最终定案。",
+      "turn": 1
+    },
+    {
+      "role": "assistant",
+      "content": "记得明天要检查 PR-123 的错误码 ERROR_TIMEOUT。",
+      "turn": 2
+    },
+    {
+      "role": "user",
+      "content": "暂时先放一放那个 https://example.com/docs 的方案。",
+      "turn": 3
+    },
+    {
+      "role": "user",
+      "content": "Remember to review the deployment config app=prod.",
+      "turn": 4
+    },
+    {
+      "role": "assistant",
+      "content": "系统使用 Python 作为后备压缩方案。",
+      "turn": 5
+    },
+    {
+      "role": "user",
+      "content": "我们决定采用 Rust 核心实现，最终定案。",
+      "turn": 6
+    },
+    {
+      "role": "assistant",
+      "content": "下一步需要跑官方 Compact-Bench 基准测试。",
+      "turn": 7
+    }
+  ],
+  "max_sentences": 12,
+  "python": {
+    "summary": "[决定] 我们决定采用 Rust 核心实现，最终定案\n[待办] 下一步需要跑官方 Compact-Bench 基准测试\n[事实] 记得明天要检查 PR-123 的错误码 ERROR_TIMEOUT 暂时先放一放那个 https://example.com/docs 的方案 Remember to review the deployment config app=prod. 系统使用 Python 作为后备压缩方案",
+    "decisions": [
+      "我们决定采用 Rust 核心实现，最终定案"
+    ],
+    "todos": [
+      "下一步需要跑官方 Compact-Bench 基准测试"
+    ],
+    "facts": [
+      "记得明天要检查 PR-123 的错误码 ERROR_TIMEOUT",
+      "暂时先放一放那个 https://example.com/docs 的方案",
+      "Remember to review the deployment config app=prod.",
+      "系统使用 Python 作为后备压缩方案"
+    ],
+    "dropped_count": 1,
+    "original_chars": 215,
+    "compressed_chars": 208,
+    "compression_ratio": 1.0336538461538463,
+    "engine": "python"
+  },
+  "rust": {
+    "summary": "[决定] 我们决定采用 Rust 核心实现，最终定案。\n[待办] Remember to review the deployment config app=prod. 下一步需要跑官方 Compact-Bench 基准测试。\n[事实] 记得明天要检查 PR-123 的错误码 ERROR_TIMEOUT。 系统使用 Python 作为后备压缩方案。\n[结构化细节] https://example.com/docs",
+    "decisions": [
+      "我们决定采用 Rust 核心实现，最终定案。"
+    ],
+    "todos": [
+      "Remember to review the deployment config app=prod.",
+      "下一步需要跑官方 Compact-Bench 基准测试。"
+    ],
+    "facts": [
+      "记得明天要检查 PR-123 的错误码 ERROR_TIMEOUT。",
+      "系统使用 Python 作为后备压缩方案。"
+    ],
+    "dropped_count": 2,
+    "original_chars": 215,
+    "compressed_chars": 207,
+    "compression_ratio": 1.04
+  }
+}

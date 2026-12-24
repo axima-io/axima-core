@@ -1,0 +1,7 @@
+Axima 是一个可验证的上下文压缩技术栈。
+Axima-Flux 提供可验证上下文压缩引擎。
+Axima 使用 BM25 词频检索。
+Axima-RAG 属于零成本检索技术。
+Compact-Bench 提供官方评测数据。
+Axima-CJK 提供中文分词能力。
+Axima 使用确定性算法。

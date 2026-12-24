@@ -1,0 +1,12 @@
+# Axima 分层压缩
+## 核心机制
+评分竞争双通道保留去重撤销检测，这是引擎的四大核心机制。
+- 保留函数签名
+- 去掉冗余注释
+def compress(text, budget):
+    tokens = tokenize(text)
+    return select_top(tokens, budget)
+## 可验证性
+每条结果带凭证，可独立复算，篡改可检出。
+- 覆盖率可核对
+- 保真度可复算
