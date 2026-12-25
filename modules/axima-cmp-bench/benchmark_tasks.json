@@ -1,0 +1,55 @@
+[
+  {
+    "name": "fix-auth-timeout",
+    "steps": [
+      "Inspect repo README and tests. Root cause candidate KEY_TOKEN=TOKEN-ALPHA-991 found in module auth.py.",
+      "Run unit tests test_login and test_session: all pass before change.",
+      "Search related middleware for cookie flags and session expiry defaults.",
+      "Read docs on HTTP headers and reverse proxy forwarding behaviour.",
+      "List package versions and lockfile hashes for reproducibility.",
+      "Draft patch adjusting timeout_ms to 3000 and verify no regressions."
+    ],
+    "needles": ["TOKEN-ALPHA-991"]
+  },
+  {
+    "name": "trace-db-lock",
+    "steps": [
+      "Database incident report incident-7788 mentions table inventory_lock and deadlock on warehouse_id.",
+      "Collect slow query log sample from replica node db-replica-03.",
+      "Check connection pool settings and transaction isolation levels.",
+      "Inspect ORM migration files for missing composite index.",
+      "Review application retry middleware behaviour under 409 conflict."
+    ],
+    "needles": ["inventory_lock"]
+  },
+  {
+    "name": "api-schema-migrate",
+    "steps": [
+      "API contract field required_field=customer_ref_v2 appears in spec.json.",
+      "Generate OpenAPI diff for breaking changes in v2 endpoints.",
+      "Update client SDK models and run type checker.",
+      "Run integration tests against staging sandbox environment."
+    ],
+    "needles": ["customer_ref_v2"]
+  },
+  {
+    "name": "log-filter-bug",
+    "steps": [
+      "Parser fails when level value is lowercase debug_level and keyword contains pipe character.",
+      "Check regex rules for multiline stack traces in parser.py.",
+      "Add regression test for mixed case levels and escaped quotes.",
+      "Verify CLI filter output formatting and exit codes."
+    ],
+    "needles": ["debug_level"]
+  },
+  {
+    "name": "deploy-check",
+    "steps": [
+      "Canary release version v2.4.1 started on cluster prod-east-1.",
+      "Monitor error budget burn rate and p99 latency dashboard.",
+      "Confirm feature flag dark_mode rollout percentage stays at 10 percent.",
+      "Record deployment approval note in release log."
+    ],
+    "needles": ["v2.4.1"]
+  }
+]

@@ -10,7 +10,7 @@ Verifiable deterministic compression core plus full CS fundamentals.
 
 核心技术（Flux/CJK/CLI/RAG/SPEC/compress*）与计算机基础（compiler/db/os/net/vm/fs/graph/search/ds/info/linalg/stats/crypto/crdt/consensus/conc 等）。
 
-**模块数**：48 ｜ **测试文件**：93 ｜ **逐条 PASS**：683
+**模块数**：51 ｜ **测试文件**：99 ｜ **逐条 PASS**：603
 
 ## 用途与边界 / Use & limits
 
@@ -22,54 +22,57 @@ Verifiable deterministic compression core plus full CS fundamentals.
 
 | 模块 | 测试文件 | 逐条 PASS |
 |---|---:|---:|
-| `axima-agent` | 1 | 24 |
-| `axima-audit` | 2 | 14 |
-| `axima-automata` | 2 | 15 |
-| `axima-benchmark` | 2 | 14 |
-| `axima-bpe` | 2 | 14 |
-| `axima-cjk` | 1 | 11 |
-| `axima-cli` | 1 | 10 |
-| `axima-compiler` | 2 | 14 |
-| `axima-compress` | 2 | 17 |
-| `axima-compress-code` | 2 | 13 |
-| `axima-compress-data` | 2 | 12 |
-| `axima-compress-doc` | 2 | 12 |
-| `axima-compress-quality` | 2 | 13 |
-| `axima-conc` | 2 | 9 |
-| `axima-consensus` | 2 | 9 |
-| `axima-corpus` | 2 | 14 |
-| `axima-crdt` | 2 | 12 |
-| `axima-cron` | 2 | 11 |
-| `axima-crypto` | 2 | 11 |
-| `axima-db` | 2 | 16 |
-| `axima-diff` | 2 | 15 |
-| `axima-ds` | 2 | 15 |
-| `axima-encode` | 2 | 9 |
-| `axima-fs` | 2 | 9 |
-| `axima-graph` | 2 | 9 |
-| `axima-hierarchical` | 2 | 13 |
-| `axima-image` | 2 | 9 |
-| `axima-info` | 2 | 16 |
-| `axima-kb` | 2 | 15 |
-| `axima-linalg` | 2 | 14 |
-| `axima-mcp` | 1 | 10 |
-| `axima-net` | 2 | 10 |
-| `axima-opt` | 2 | 16 |
-| `axima-os` | 4 | 33 |
-| `axima-parse` | 2 | 10 |
-| `axima-proof` | 2 | 19 |
-| `axima-rag` | 1 | 11 |
-| `axima-receipt` | 2 | 54 |
-| `axima-reversible` | 2 | 14 |
-| `axima-search` | 2 | 10 |
-| `axima-standard` | 2 | 18 |
-| `axima-stats` | 2 | 9 |
-| `axima-stream` | 2 | 13 |
-| `axima-suite` | 2 | 15 |
-| `axima-verify` | 2 | 13 |
-| `axima-viz` | 2 | 12 |
-| `axima-vm` | 2 | 11 |
-| `axima-workflow` | 2 | 16 |
+| `axima-agent` | 1 | 1 |
+| `axima-audit` | 2 | 12 |
+| `axima-automata` | 2 | 13 |
+| `axima-benchmark` | 2 | 12 |
+| `axima-bpe` | 2 | 12 |
+| `axima-cjk` | 1 | 10 |
+| `axima-cli` | 1 | 9 |
+| `axima-cmp-bench` | 2 | 10 |
+| `axima-compiler` | 2 | 12 |
+| `axima-compress` | 2 | 15 |
+| `axima-compress-code` | 2 | 11 |
+| `axima-compress-data` | 2 | 10 |
+| `axima-compress-doc` | 2 | 10 |
+| `axima-compress-quality` | 2 | 11 |
+| `axima-conc` | 2 | 7 |
+| `axima-consensus` | 2 | 7 |
+| `axima-corpus` | 2 | 12 |
+| `axima-crdt` | 2 | 10 |
+| `axima-cron` | 2 | 9 |
+| `axima-crypto` | 2 | 9 |
+| `axima-db` | 2 | 14 |
+| `axima-diff` | 2 | 13 |
+| `axima-ds` | 2 | 13 |
+| `axima-encode` | 2 | 7 |
+| `axima-fs` | 2 | 7 |
+| `axima-graph` | 2 | 7 |
+| `axima-hierarchical` | 2 | 11 |
+| `axima-image` | 2 | 7 |
+| `axima-info` | 2 | 14 |
+| `axima-kb` | 2 | 13 |
+| `axima-linalg` | 2 | 12 |
+| `axima-mcp` | 1 | 9 |
+| `axima-net` | 2 | 8 |
+| `axima-opt` | 2 | 14 |
+| `axima-os` | 4 | 29 |
+| `axima-parse` | 2 | 8 |
+| `axima-proof` | 2 | 17 |
+| `axima-rag` | 1 | 10 |
+| `axima-rate-distortion` | 2 | 10 |
+| `axima-receipt` | 2 | 56 |
+| `axima-reversible` | 2 | 12 |
+| `axima-search` | 2 | 8 |
+| `axima-standard` | 2 | 16 |
+| `axima-stats` | 2 | 7 |
+| `axima-stream` | 2 | 11 |
+| `axima-suite` | 2 | 13 |
+| `axima-surprisal-prune` | 2 | 11 |
+| `axima-verify` | 2 | 11 |
+| `axima-viz` | 2 | 10 |
+| `axima-vm` | 2 | 9 |
+| `axima-workflow` | 2 | 14 |
 
 ## 测试数据 / Test data
 
