@@ -7,9 +7,9 @@
 
 | 指标 | 实测值 | 含义 |
 |---|---:|---|
-| 模块数 | 47 | 本大仓合并的原独立仓库数 |
-| 测试文件数 | 91 | `test_*.py` 文件总数 |
-| 逐条 PASS | 629 | 运行通过的逐条 `[PASS]` 断言数（不含文件末尾汇总行） |
+| 模块数 | 48 | 本大仓合并的原独立仓库数 |
+| 测试文件数 | 93 | `test_*.py` 文件总数 |
+| 逐条 PASS | 683 | 运行通过的逐条 `[PASS]` 断言数（不含文件末尾汇总行） |
 
 **这些数字能用来做**：
 - 判断本大仓合并后各模块测试是否仍全部通过（回归基线）；
@@ -410,6 +410,22 @@
 
 **测什么（测试文件 → 测试函数）**：
 - `test_rag.py`：`test_tokenize_english`, `test_tokenize_chinese`, `test_chunk_text`, `test_chunk_invalid`, `test_index_and_search`, `test_search_relevance_order`, `test_add_documents`, `test_duplicate_chunk_raises`, `test_empty_text_chunk_no_crash`, `test_hit_to_dict`
+
+### `axima-receipt`
+
+- 测试文件：2 ｜ 逐条 PASS：54
+
+**测什么（测试文件 → 测试函数）**：
+- `test_integration.py`：`test_json_roundtrip`, `test_standalone_cli`, `test_cli_plugin_and_mcp_handlers`（JSON 往返复核、独立 CLI 退出码 0/1、`axima-cli` 插件注册、MCP `receipt_verify` / `receipt_inspect`）
+- `test_receipt.py`：`test_canonical_and_grades`, `test_build_compression`, `test_build_and_verify`, `test_tamper_detection`, `test_inconsistent_numbers`, `test_missing_sections`, `test_rounding`
+
+**实测数字（真实输出，代表什么）**：
+- `[PASS] axima-receipt unit: 40 passed, 0 failed`
+- `[PASS] axima-receipt integration: 14 passed, 0 failed`
+- 真实 E2E 收据：kept=6 / dropped=6 / coverage=0.5 / fidelity=0.6401 / 等级 C；篡改 `fidelity` 后 `commitment` 校验失败、独立 CLI 退出码 1
+
+**能用来做什么**：证明一张 `receipt.json` 自洽且未被改动；重算压缩输入/输出指纹、字数与覆盖率公式；逐条重算证据链与审计链。
+**不能用来做什么**：不证明压缩算法更优或数字真实测得；无私钥签名，不防整张伪造（自洽的伪造收据可通过校验）。
 
 ### `axima-reversible`
 

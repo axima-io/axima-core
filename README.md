@@ -10,7 +10,7 @@ Verifiable deterministic compression core plus full CS fundamentals.
 
 核心技术（Flux/CJK/CLI/RAG/SPEC/compress*）与计算机基础（compiler/db/os/net/vm/fs/graph/search/ds/info/linalg/stats/crypto/crdt/consensus/conc 等）。
 
-**模块数**：47 ｜ **测试文件**：91 ｜ **逐条 PASS**：629
+**模块数**：48 ｜ **测试文件**：93 ｜ **逐条 PASS**：683
 
 ## 用途与边界 / Use & limits
 
@@ -59,6 +59,7 @@ Verifiable deterministic compression core plus full CS fundamentals.
 | `axima-parse` | 2 | 10 |
 | `axima-proof` | 2 | 19 |
 | `axima-rag` | 1 | 11 |
+| `axima-receipt` | 2 | 54 |
 | `axima-reversible` | 2 | 14 |
 | `axima-search` | 2 | 10 |
 | `axima-standard` | 2 | 18 |

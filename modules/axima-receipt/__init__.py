@@ -1,0 +1,41 @@
+"""axima-receipt · 统一可验证收据 / unified verifiable receipt."""
+
+from receipt import (
+    SCHEMA,
+    PRODUCER,
+    CheckItem,
+    VerifyReport,
+    audit_event_hash,
+    build_certificate,
+    build_compression,
+    build_receipt,
+    canonical,
+    compute_coverage,
+    evidence_chain_hash,
+    evidence_commitment,
+    fingerprint_text,
+    grade_for,
+    receipt_commitment,
+    sha256_hex,
+    verify_receipt,
+)
+
+__all__ = [
+    "SCHEMA",
+    "PRODUCER",
+    "CheckItem",
+    "VerifyReport",
+    "audit_event_hash",
+    "build_certificate",
+    "build_compression",
+    "build_receipt",
+    "canonical",
+    "compute_coverage",
+    "evidence_chain_hash",
+    "evidence_commitment",
+    "fingerprint_text",
+    "grade_for",
+    "receipt_commitment",
+    "sha256_hex",
+    "verify_receipt",
+]
